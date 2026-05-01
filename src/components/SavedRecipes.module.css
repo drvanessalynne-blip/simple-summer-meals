@@ -1,0 +1,159 @@
+.page {
+  min-height: 100vh;
+  background: #f4f9f2;
+  padding-bottom: 40px;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px 16px;
+  background: #ffffff;
+  border-bottom: 0.5px solid #cddec8;
+}
+
+.homeBtn {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #5a7a5a;
+  background: none;
+  border: 0.5px solid #cddec8;
+  padding: 8px 14px;
+  border-radius: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.homeBtn:hover {
+  background: #edf5ea;
+}
+
+.title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #142014;
+}
+
+/* ── Tabs ── */
+.tabs {
+  display: flex;
+  background: #ffffff;
+  border-bottom: 0.5px solid #cddec8;
+}
+
+.tab {
+  flex: 1;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 14px 8px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  color: #8aaa88;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.tabActive {
+  color: #2a5028;
+  border-bottom-color: #4e8e3e;
+}
+
+/* ── Recipe list ── */
+.list {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 17px;
+  color: #8aaa88;
+  text-align: center;
+  padding: 56px 24px;
+  line-height: 1.65;
+}
+
+/* ── Saved recipe card ── */
+.card {
+  background: #ffffff;
+  border-radius: 6px;
+  border: 0.5px solid #cddec8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.cardMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.cardCategory {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #8aaa88;
+}
+
+.cardName {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #142014;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardPill {
+  display: inline-block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #4a6848;
+  border: 0.5px solid #b0c8b0;
+  padding: 4px 10px;
+  border-radius: 2px;
+  white-space: nowrap;
+  align-self: flex-start;
+}
+
+.viewBtn {
+  flex-shrink: 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 10px 14px;
+  background: #edf5ea;
+  border: 0.5px solid #b0c8b0;
+  border-radius: 3px;
+  color: #2a5028;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.viewBtn:hover {
+  filter: brightness(0.93);
+}

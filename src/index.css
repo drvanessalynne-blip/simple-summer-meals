@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4f9f2;
+  font-family: 'DM Sans', sans-serif;
+  color: #142014;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Centered app container — 430px mobile, 860px desktop */
+.appContainer {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f4f9f2;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .appContainer {
+    max-width: 860px;
+    box-shadow: 0 0 48px rgba(0, 0, 0, 0.07);
+  }
+}

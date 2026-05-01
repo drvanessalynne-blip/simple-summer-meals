@@ -1,0 +1,212 @@
+/* ─────────────────────────────────────────
+   Pastel Title Band (replaces photo hero)
+   ───────────────────────────────────────── */
+.titleBand {
+  background: #e6f4e2;
+  padding: 22px 20px 20px;
+  text-align: center;
+  border-bottom: 0.5px solid #cddec8;
+}
+
+.counter {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #8aaa88;
+  margin-bottom: 14px;
+}
+
+.categoryTag {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #5a8a58;
+  margin-bottom: 10px;
+}
+
+.recipeName {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #142014;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.pillRow {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #4a6848;
+  border: 0.5px solid #b0c8b0;
+  padding: 6px 14px;
+  border-radius: 2px;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+/* ─────────────────────────────────────────
+   Content area
+   ───────────────────────────────────────── */
+.content {
+  background: #ffffff;
+  margin-top: 8px;
+  padding: 22px 20px;
+  padding-bottom: 100px; /* clear fixed action bar */
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+/* Section header */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sectionLabel {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #8aaa88;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sectionLine {
+  flex: 1;
+  border: none;
+  border-bottom: 0.5px solid #cddec8;
+}
+
+/* Ingredients */
+.ingredientList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ingredientItem {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 17px;
+  color: #142014;
+  line-height: 1.7;
+}
+
+.dash {
+  color: #a0c0a0;
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+/* Instructions */
+.instructionList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.instructionItem {
+  display: flex;
+  gap: 14px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 17px;
+  color: #142014;
+  line-height: 1.7;
+}
+
+.stepNum {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #8aaa88;
+  flex-shrink: 0;
+  padding-top: 5px;
+  min-width: 20px;
+}
+
+/* ─────────────────────────────────────────
+   Fixed action bar — 4 buttons
+   Centered to match the appContainer width
+   ───────────────────────────────────────── */
+.actionBar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  border-top: 0.5px solid #cddec8;
+  background: #ffffff;
+  z-index: 100;
+}
+
+.actionBtn {
+  flex: 1;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 16px 4px;
+  border: none;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.actionBtn:not(:last-child) {
+  border-right: 0.5px solid #cddec8;
+}
+
+.actionBtn:hover {
+  filter: brightness(0.93);
+}
+
+.btnBack    { background: #f0ece0; color: #4a3a18; font-weight: 600; }
+.btnLike    { background: #d8edd4; color: #1a4a18; }
+.btnDislike { background: #f5d8d8; color: #6a1818; }
+.btnSkip    { background: #d8dff5; color: #182060; }
+.btnHome    { background: #f0ece4; color: #3a3020; }
+
+/* ─────────────────────────────────────────
+   Desktop
+   ───────────────────────────────────────── */
+@media (min-width: 768px) {
+  .recipeName {
+    font-size: 34px;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .actionBar {
+    max-width: 860px;
+  }
+}
